@@ -4,7 +4,7 @@ Neuroimmunologist by training (PhD), now working on statistical programming and 
 
 <!-- contribution-blues:start -->
 
-https://github.com/user-attachments/assets/ee3fc03a-a54a-4dbb-9aeb-e6a5e43fa00a
+https://github.com/user-attachments/assets/67158bd5-2584-4e79-bb46-4a7d9d3c4806
 
 <!-- contribution-blues:end -->
 
